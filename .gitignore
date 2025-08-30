@@ -21,3 +21,13 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Excel files (data files should not be committed)
+*.xlsx
+*.xls
+
+# VS Code settings
+.vscode/
+
+# IDE files
+.idea/
